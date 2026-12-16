@@ -5,7 +5,11 @@ date: 2023-04-24
 
 description: The Architecture by Implication (ABI) antipattern is a common issue that arises in software design when developers make design decisions implicitly rather than explicitly, which can lead to a poorly defined and chaotic architecture.
 weight: 20
+params:
+  image: /antipatterns/images/architecture-by-implication.png
 ---
+
+![architecture by implication](./images/architecture-by-implication.png)
 
 ## Introduction
 

@@ -8,7 +8,11 @@ description: Aggregate complexity is a code metric introduced by Steve Smith (Ar
 weight: 10
 aliases:
   - /terms/aggregate-complexity/
+params:
+  image: /metrics/images/aggregate-complexity.png
 ---
+
+![aggregate complexity](./images/aggregate-complexity.png)
 
 Aggregate complexity is a code metric introduced by Steve Smith (Ardalis) in 2018 that measures the overall complexity of a software application by aggregating the individual complexity scores — typically [cyclomatic complexity](/metrics/cyclomatic-complexity/) or [cognitive complexity](/metrics/cognitive-complexity/) — of every method in the codebase. Rather than flagging individual hotspot methods, aggregate complexity gives a single number representing the total complexity burden carried by the entire application.
 

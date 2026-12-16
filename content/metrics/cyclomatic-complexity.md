@@ -8,7 +8,11 @@ description: Cyclomatic complexity is a quantitative measure of the number of li
 weight: 50
 aliases:
   - /terms/cyclomatic-complexity/
+params:
+  image: /metrics/images/cyclomatic-complexity.png
 ---
+
+![cyclomatic complexity](./images/cyclomatic-complexity.png)
 
 Cyclomatic complexity is a software metric introduced by Thomas J. McCabe in 1976 that counts the number of linearly independent paths through a method or function. It provides an objective, numerical measure of how complex a piece of code is from a control-flow perspective.
 

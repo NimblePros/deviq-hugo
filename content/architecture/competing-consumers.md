@@ -3,7 +3,11 @@ title: Competing Consumers Pattern
 date: 2026-03-14
 description: Competing Consumers is an architecture pattern in which a queue is filled with work requests or commands, and one or more consumers pull messages from the queue and process them.
 weight: 80
+params:
+  image: /architecture/images/competing-consumers.png
 ---
+
+![competing consumers pattern](./images/competing-consumers.png)
 
 The Competing Consumers pattern is a distributed systems pattern in which producers place work items on a shared queue and multiple consumer instances compete to pull and process those messages. Because the queue delivers each message to exactly one consumer, multiple consumers can work in parallel without duplicating effort. The consumer that successfully claims a message owns it for the duration of processing.
 

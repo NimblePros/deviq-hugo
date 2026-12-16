@@ -8,7 +8,11 @@ description: Cognitive complexity is a code metric that measures how difficult a
 weight: 30
 aliases:
   - /terms/cognitive-complexity/
+params:
+  image: /metrics/images/cognitive-complexity.png
 ---
+
+![cognitive complexity](./images/cognitive-complexity.png)
 
 Cognitive complexity is a code metric developed by G. Ann Campbell at SonarSource (published 2018) that attempts to measure how hard a piece of code is for a human to understand, rather than how structurally complex it is. Where [cyclomatic complexity](/metrics/cyclomatic-complexity/) counts independent execution paths, cognitive complexity penalizes the patterns that actually make code hard to read — primarily nesting and flow-breaking constructs.
 

@@ -8,7 +8,7 @@ date: 2023-12-12
 aliases:
   - /tools/tools-overview/
 params:
-  image: /tools/images/terms-overview.png
+  image: /tools/images/tools-overview.png
 ---
 
 These are tools that are commonly used in software development or software architecture.
