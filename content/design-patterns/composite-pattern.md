@@ -5,7 +5,11 @@ date: 2026-03-09
 
 description: The Composite Design Pattern composes objects into tree structures to represent part-whole hierarchies, letting clients treat individual objects and compositions of objects uniformly. Learn how to implement the Composite pattern in C#.
 weight: 70
+params:
+  image: /design-patterns/images/composite-pattern.png
 ---
+
+![composite design pattern](./images/composite-pattern.png)
 
 ## What is the Composite Design Pattern?
 

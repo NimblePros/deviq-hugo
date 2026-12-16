@@ -5,7 +5,11 @@ date: 2026-03-09
 
 description: The Lazy Load Pattern defers the initialization of an object or resource until it is actually needed, avoiding unnecessary work and improving application startup performance.
 weight: 180
+params:
+  image: /design-patterns/images/lazy-load-pattern.png
 ---
+
+![lazy load pattern](./images/lazy-load-pattern.png)
 
 ## What is the Lazy Load Pattern?
 

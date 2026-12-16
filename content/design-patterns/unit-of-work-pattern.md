@@ -5,7 +5,11 @@ date: 2026-03-09
 
 description: The Unit of Work Pattern maintains a list of objects affected by a business transaction and coordinates the writing out of changes as a single atomic operation. Learn how to implement it in C# with Entity Framework Core.
 weight: 380
+params:
+  image: /design-patterns/images/unit-of-work-pattern.png
 ---
+
+![unit of work pattern](./images/unit-of-work-pattern.png)
 
 ## What is the Unit of Work Pattern?
 

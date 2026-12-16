@@ -5,7 +5,11 @@ date: 2026-03-09
 
 description: The Visitor Design Pattern lets you define a new operation on elements of an object structure without changing the classes of those elements. Learn how to implement the Visitor pattern in C# with practical examples.
 weight: 390
+params:
+  image: /design-patterns/images/visitor-pattern.png
 ---
+
+![visitor design pattern](./images/visitor-pattern.png)
 
 ## What is the Visitor Design Pattern?
 
