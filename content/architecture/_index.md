@@ -27,8 +27,11 @@ An *architecture style* is a high level approach to how an application is struct
 
 ## Architecture Patterns
 
+- [Agent Definition Files](/architecture/agent-definition-files/)
+- [AI Pipelines](/architecture/ai-pipelines/)
 - [Competing Consumers Pattern](/architecture/competing-consumers/)
 - [Sidecar Pattern](/architecture/sidecar-pattern/)
+- [Skill Files](/architecture/skill-files/)
 - [Tactical Forking Pattern](/architecture/tactical-forking/)
 - [Web-Queue-Worker Architecture](/architecture/web-queue-worker-architecture/)
 

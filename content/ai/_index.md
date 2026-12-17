@@ -77,7 +77,14 @@ Ways of working effectively with AI coding assistants and agents.
 
 Reusable structures for organizing agents, prompts, and the files that configure them.
 
-More patterns are coming soon.
+- [Agent Definition Files](/architecture/agent-definition-files/) - files that define a specialized
+  agent: its role, tools, model, and system prompt.
+- [AI Pipelines](/architecture/ai-pipelines/) - chain LLM calls, tool calls, and deterministic
+  checks into a fixed, testable sequence.
+- [Prompting Patterns](/design-patterns/prompting-patterns/) - reusable prompt structures such as
+  personas, few-shot examples, step-by-step reasoning, and self-critique.
+- [Skill Files](/architecture/skill-files/) - packaged instructions an agent loads on demand,
+  keeping only a short description in context until needed.
 
 ## Antipatterns
 
