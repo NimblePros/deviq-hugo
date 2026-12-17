@@ -90,7 +90,10 @@ Reusable structures for organizing agents, prompts, and the files that configure
 
 Common mistakes when working with AI, and what to do instead.
 
-More antipatterns are coming soon.
+- [One-Shot Massive Prompts](/antipatterns/one-shot-massive-prompts/) - cramming a whole feature into
+  one giant prompt and expecting a complete, correct result.
+- [Overshooting Context Windows](/antipatterns/overshooting-context-windows/) - loading an agent with
+  more than it can use well, which degrades results and raises cost.
 
 ## Related Content
 
