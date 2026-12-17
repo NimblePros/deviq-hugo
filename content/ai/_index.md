@@ -1,0 +1,77 @@
+---
+title: "AI"
+description: "An overview of DevIQ's AI-related content: the terms, principles, practices, patterns, and antipatterns of building software with large language models and AI agents."
+weight: 5
+cascade:
+  type: docs
+date: 2026-12-17
+params:
+  image: /ai/images/ai-overview.png
+---
+
+![AI in Software Development](./images/ai-overview.png)
+
+Large language models (LLMs) and AI coding agents have quickly become part of everyday software
+development. They bring a new vocabulary, new ways of working, and new ways for things to go
+wrong. This page collects DevIQ's AI-related content in one place. Each topic lives in the
+section where it best fits - a term in Terms, a practice in Practices, and so on - and is
+linked from here so it is easy to find.
+
+Much of what works well with AI is not new. Classic principles like
+[Progressive Disclosure](/principles/progressive-disclosure/) and
+[Separation of Concerns](/principles/separation-of-concerns/), and practices like
+[Test-Driven Development](/practices/test-driven-development/), apply just as much - sometimes
+more - when an agent is writing the code.
+
+## Table of Contents
+
+- [Terms](#terms)
+- [Principles](#principles)
+- [Practices](#practices)
+- [Patterns](#patterns)
+- [Antipatterns](#antipatterns)
+- [Related Content](#related-content)
+
+## Terms
+
+The vocabulary you need to understand how LLMs and agents work.
+
+More terms are coming soon.
+
+## Principles
+
+Guiding ideas for designing systems that include AI.
+
+- [Progressive Disclosure](/principles/progressive-disclosure/) - reveal detail on demand rather
+  than front-loading it, which is how well-designed agent context, skills, and tools should work.
+
+## Practices
+
+Ways of working effectively with AI coding assistants and agents.
+
+More practices are coming soon.
+
+## Patterns
+
+Reusable structures for organizing agents, prompts, and the files that configure them.
+
+More patterns are coming soon.
+
+## Antipatterns
+
+Common mistakes when working with AI, and what to do instead.
+
+More antipatterns are coming soon.
+
+## Related Content
+
+These articles are not primarily about AI, but discuss how it relates to their topics.
+
+- [Amara's Law](/laws/amaras-law/) - we overestimate a technology's short-term effect and
+  underestimate its long-term effect, a pattern AI has followed more than once.
+- [McLuhan's Law](/laws/mcluhans-law/) - the tools we choose, including AI coding assistants,
+  shape how we think and design.
+- [Tesler's Law](/laws/teslers-law/) - AI-assisted tooling moves complexity around rather than
+  removing it.
+- [Architecture Decision Records](/practices/architecture-decision-records/) - AI assistants can
+  help draft decision records, but always review what they produce.
