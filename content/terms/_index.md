@@ -15,5 +15,10 @@ These are terms that are commonly used in software development or software archi
 
 - [Bus Factor](/terms/bus-factor/)
 - [Cohesion](/terms/cohesion/)
+- [Context Compaction](/terms/context-compaction/)
+- [Context Window](/terms/context-window/)
 - [Kinds of Models](/terms/kinds-of-models/)
+- [Large Language Model (LLM)](/terms/large-language-model/)
+- [Model Context Protocol (MCP)](/terms/model-context-protocol/)
 - [Technical Debt](/terms/technical-debt/)
+- [Temperature](/terms/temperature/)

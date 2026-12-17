@@ -36,7 +36,16 @@ more - when an agent is writing the code.
 
 The vocabulary you need to understand how LLMs and agents work.
 
-More terms are coming soon.
+- [Context Compaction](/terms/context-compaction/) - summarize earlier work in a long session to
+  free up space in the context window without losing the thread.
+- [Context Window](/terms/context-window/) - everything a model can see at once, and the token
+  limit that bounds it.
+- [Large Language Model (LLM)](/terms/large-language-model/) - a neural network trained on text
+  to predict the next token; the engine behind AI assistants and agents.
+- [Model Context Protocol (MCP)](/terms/model-context-protocol/) - an open standard for
+  connecting AI applications to external tools, data, and prompts.
+- [Temperature](/terms/temperature/) - the setting that controls how random a model's output is,
+  and a key source of nondeterminism.
 
 ## Principles
 
