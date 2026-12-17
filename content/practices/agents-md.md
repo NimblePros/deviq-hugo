@@ -83,6 +83,8 @@ Order management API (ASP.NET Core, .NET 10) with a React admin UI in `/web`.
 
 - [Planning](/practices/planning/)
 - [Spec-Driven Development](/practices/spec-driven-development/)
+- [Skill Files](/architecture/skill-files/)
+- [Agent Definition Files](/architecture/agent-definition-files/)
 - [Architecture Decision Records](/practices/architecture-decision-records/)
 - [Progressive Disclosure](/principles/progressive-disclosure/)
 - [Context Window](/terms/context-window/)

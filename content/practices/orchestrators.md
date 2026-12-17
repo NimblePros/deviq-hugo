@@ -69,6 +69,8 @@ An orchestrator is a hub-and-spoke arrangement: one agent directs, and the worke
 ## Related Practices
 
 - [Agent Teams](/practices/agent-teams/)
+- [AI Pipelines](/architecture/ai-pipelines/)
+- [Agent Definition Files](/architecture/agent-definition-files/)
 - [Planning](/practices/planning/)
 - [Spec-Driven Development](/practices/spec-driven-development/)
 - [Ralph Loops](/practices/ralph-loops/)

@@ -99,6 +99,8 @@ This mirrors good human practice: [pair programming](/practices/pair-programming
 ## Related Practices
 
 - [Orchestrators](/practices/orchestrators/)
+- [AI Pipelines](/architecture/ai-pipelines/)
+- [Agent Definition Files](/architecture/agent-definition-files/)
 - [Planning](/practices/planning/)
 - [AGENTS.md](/practices/agents-md/)
 - [Pair Programming](/practices/pair-programming/)
