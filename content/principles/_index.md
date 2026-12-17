@@ -22,6 +22,7 @@ Consistently following good principles is important to good code. This means app
 - [Don't Repeat Yourself](/principles/dont-repeat-yourself/)
 - [Encapsulation](/principles/encapsulation/)
 - [Explicit Dependencies](/principles/explicit-dependencies-principle/)
+- [Fail Fast](/principles/fail-fast/)
 - [Fairbairn Threshold](/principles/fairbairn-threshold/)
 - [Hollywood](/principles/hollywood-principle/)
 - [Integration Operation Segregation (IOSP)](/principles/integration-operation-segregation-principle/)
