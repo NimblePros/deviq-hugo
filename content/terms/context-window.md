@@ -53,7 +53,7 @@ The attention mechanism at the heart of the transformer architecture compares to
 
 ## A Bigger Window Is Not a Free Lunch
 
-Fitting in the window is not the same as being used well. Research on long-context models has found that they can use information at the beginning and end of a long input more reliably than information buried in the middle. In practice, a crowded context tends to lead to:
+Fitting in the window is not the same as being used well. A 2023 study found that the models it tested used information at the beginning and end of a long input more reliably than information buried in the middle. Newer models may handle this better, but crowded contexts still tend to hurt results, so test with your own model. In practice, a crowded context tends to lead to:
 
 - **Higher cost and latency.** Every token is processed on every request.
 - **Distraction.** Irrelevant material can pull the model away from the task.
@@ -75,6 +75,7 @@ Several practices help you spend the budget wisely:
 
 - [Large Language Model (LLM)](/terms/large-language-model/)
 - [Context Compaction](/terms/context-compaction/)
+- [Overshooting Context Windows](/antipatterns/overshooting-context-windows/)
 - [Model Context Protocol (MCP)](/terms/model-context-protocol/)
 - [Progressive Disclosure](/principles/progressive-disclosure/)
 - [AI overview](/ai/)

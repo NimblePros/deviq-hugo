@@ -95,6 +95,7 @@ They work together. A specification says what must be built; a plan says how to 
 ## Related Practices
 
 - [Spec-Driven Development](/practices/spec-driven-development/)
+- [One-Shot Massive Prompts](/antipatterns/one-shot-massive-prompts/)
 - [AGENTS.md](/practices/agents-md/)
 - [Update the Plan](/practices/update-the-plan/)
 - [Know Where You Are Going](/practices/know-where-you-are-going/)
