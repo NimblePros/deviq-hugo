@@ -24,6 +24,7 @@ Good coding practices are important to good code. They can help to guide program
 - [Collective Code Ownership](/practices/collective-code-ownership/)
 - [Common Architectural Vision](/practices/common-architectural-vision/)
 - [Continuous Integration](/practices/continuous-integration/)
+- [Defensive Programming](/practices/defensive-programming/)
 - [Dependency Injection](/practices/dependency-injection/)
 - [Descriptive Error Messages](/practices/descriptive-error-messages/)
 - [Dogfooding](/practices/dogfooding/)
