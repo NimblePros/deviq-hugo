@@ -23,6 +23,13 @@ type: docs
 
 {{< hextra/feature-grid cols="4" >}}
   {{< hextra/feature-card
+    title="AI"
+    subtitle="Explore AI →"
+    link="/ai/"
+    class="deviq-card-even"
+    icon="sparkles"
+  >}}
+  {{< hextra/feature-card
     title="Design Patterns"
     subtitle="Explore Design Patterns →"
     link="/design-patterns/"
