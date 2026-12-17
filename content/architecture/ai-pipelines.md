@@ -118,6 +118,7 @@ A [Ralph loop](/practices/ralph-loops/) is a related structure: it repeats a pip
 - [Prompting Patterns](/design-patterns/prompting-patterns/)
 - [Agent Definition Files](/architecture/agent-definition-files/)
 - [Model Context Protocol (MCP)](/terms/model-context-protocol/)
+- [The Determinism Sandwich](/principles/determinism-sandwich/)
 - [AI overview](/ai/)
 
 ## References

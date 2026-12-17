@@ -51,6 +51,8 @@ The vocabulary you need to understand how LLMs and agents work.
 
 Guiding ideas for designing systems that include AI.
 
+- [The Determinism Sandwich](/principles/determinism-sandwich/) - wrap the probabilistic model step
+  between deterministic input preparation and deterministic verification.
 - [Progressive Disclosure](/principles/progressive-disclosure/) - reveal detail on demand rather
   than front-loading it, which is how well-designed agent context, skills, and tools should work.
 
