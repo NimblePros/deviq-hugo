@@ -20,5 +20,6 @@ These are terms that are commonly used in software development or software archi
 - [Kinds of Models](/terms/kinds-of-models/)
 - [Large Language Model (LLM)](/terms/large-language-model/)
 - [Model Context Protocol (MCP)](/terms/model-context-protocol/)
+- [Retrieval-Augmented Generation (RAG)](/practices/retrieval-augmented-generation/)
 - [Technical Debt](/terms/technical-debt/)
 - [Temperature](/terms/temperature/)

@@ -58,7 +58,20 @@ Guiding ideas for designing systems that include AI.
 
 Ways of working effectively with AI coding assistants and agents.
 
-More practices are coming soon.
+- [Agent Teams](/practices/agent-teams/) - specialized agents with defined roles, such as writer and
+  reviewer, that check one another's work.
+- [AGENTS.md](/practices/agents-md/) - a repository file that gives coding agents the project
+  instructions they need.
+- [Orchestrators](/practices/orchestrators/) - a coordinating agent that breaks work into subtasks,
+  delegates to workers, and integrates results.
+- [Planning](/practices/planning/) - have the agent research and propose a plan that a human approves
+  before any code changes.
+- [Ralph Loops](/practices/ralph-loops/) - run an agent repeatedly with the same prompt and specs until
+  the work converges.
+- [Retrieval-Augmented Generation (RAG)](/practices/retrieval-augmented-generation/) - retrieve
+  relevant information and add it to the prompt so answers are grounded.
+- [Spec-Driven Development](/practices/spec-driven-development/) - treat a written spec as the source
+  of truth for plans, tasks, code, and tests.
 
 ## Patterns
 
