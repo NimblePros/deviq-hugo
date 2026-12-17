@@ -98,6 +98,7 @@ var invoice = JsonSerializer.Deserialize<InvoiceSummary>(response.Text);
 - [Large Language Model (LLM)](/terms/large-language-model/)
 - [Context Window](/terms/context-window/)
 - [Tesler's Law](/laws/teslers-law/)
+- [The Determinism Sandwich](/principles/determinism-sandwich/)
 - [AI overview](/ai/)
 
 ## References
