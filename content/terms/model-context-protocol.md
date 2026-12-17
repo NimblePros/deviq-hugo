@@ -126,5 +126,5 @@ MCP makes integration easy, which creates its own responsibilities:
 - [Model Context Protocol documentation](https://modelcontextprotocol.io/)
 - [Model Context Protocol specification](https://modelcontextprotocol.io/specification)
 - [Model Context Protocol on GitHub](https://github.com/modelcontextprotocol)
-- Anthropic. [Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation). 2025.
+- Anthropic. [Donating MCP to the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation). 2025.
 - [JSON-RPC 2.0 Specification](https://www.jsonrpc.org/specification)
