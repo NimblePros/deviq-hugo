@@ -11,7 +11,9 @@ weight: 120
 
 When something unexpected or exceptional happens in a software application, usually an error message is displayed to the user and/or logged somewhere for a developer to investigate. If the error is something temporary, such as a lack of a network connection, or otherwise could be overcome by the user via some troubleshooting, it should provide enough detail for the user to understand and if possible work around the problem. If the error is meant to provide diagnostic information to a developer, it should provide enough context and detail to help the developer identify the source of the issue, in order to correct it. Error messages that are neither helpful to users nor useful for developers are worse than useless, as they simply cause frustration.
 
-For .NET developers, MSDN provides guidelines for [how to properly handle exceptions](https://msdn.microsoft.com/en-us/library/vstudio/ms229005(v=vs.100).aspx), with many examples of what _**not**_ to do. There is also a set of [exception handling best practices](https://msdn.microsoft.com/en-us/library/seyhszts(v=vs.110).aspx) on MSDN, and [another list on Code Project](http://www.codeproject.com/Articles/9538/Exception-Handling-Best-Practices-in-NET), that are both worth reviewing.
+For .NET developers, Microsoft Learn provides
+[best practices for exceptions](https://learn.microsoft.com/en-us/dotnet/standard/exceptions/best-practices-for-exceptions),
+including guidance on when to catch exceptions and how to rethrow them.
 
 ## Exception Tips
 
@@ -19,7 +21,9 @@ For .NET developers, MSDN provides guidelines for [how to properly handle except
 - Don't catch and throw a new Exception (unless you wrap the original one). To log and re-throw, just use throw;
 - Avoid catching generic exceptions (e.g. System.Exception) except at high levels in your app
 - Create domain-specific exceptions (e.g. InventoryUnavailable) to represent known exception cases at higher abstraction levels in your app
-- Make sure your exception classes are marked [Serializable] so they can be saved/sent via services
+- Return structured errors, such as
+  [Problem Details](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling#problem-details),
+  from HTTP APIs. Log the exception on the server instead of sending it to clients.
 - Avoid exceptions when you can, rather than relying on them for application flow (e.g. check if a file exists before trying to write to it, rather than trying to write to it and then handling the exception when it's not there by creating the file and trying again).
 - When logging, always log Exception.ToString() (or just Exception if the log framework accepts it as a parameter), not just Exception.Message!
 
